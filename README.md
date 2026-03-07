@@ -130,15 +130,6 @@ http://localhost:8080
 
 ---
 
-# 🧪 Testes da API
-
-As requisições podem ser testadas utilizando:
-
-* Postman
-* Insomnia
-* Thunder Client (VS Code)
-
----
 
 # 👨‍💻 Autor
 
